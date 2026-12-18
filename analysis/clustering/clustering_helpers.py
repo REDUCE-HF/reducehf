@@ -14,6 +14,11 @@ from sklearn.tree import DecisionTreeClassifier
 from sklearn.model_selection import GridSearchCV
 from sklearn.metrics import pairwise_distances
 from sklearn.metrics import roc_auc_score, silhouette_score, calinski_harabasz_score
+
+sys.path.insert(
+    0,
+    os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+)
 from sdc_helpers import apply_disclosure_control
 from config import (
     RAW_PATH, SCALED_PATH,
@@ -24,10 +29,6 @@ from config import (
 )
 
 
-sys.path.insert(
-    0,
-    os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-)
 
 
 # ============================================
